@@ -1,0 +1,12 @@
+array
+graph
+tree
+heap
+monotonic queue
+
+
+binary search
+two pointers
+trie
+hash table
+array

@@ -1,0 +1,644 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Bai21HinhVe2",
+            "request": "launch",
+            "mainClass": "Array.Bai21HinhVe2",
+            "projectName": "CodeAndBTJava_5b7fa85f"
+        },
+        {
+            "type": "java",
+            "name": "Bai21HinhVe1",
+            "request": "launch",
+            "mainClass": "Array.Bai21HinhVe1",
+            "projectName": "CodeAndBTJava_5b7fa85f"
+        },
+        {
+            "type": "java",
+            "name": "MergingArrays",
+            "request": "launch",
+            "mainClass": "TwoPointers.MergingArrays",
+            "projectName": "CodeAndBTJava_5b7fa85f"
+        },
+        {
+            "type": "java",
+            "name": "B20Validparentheses",
+            "request": "launch",
+            "mainClass": "StackAndQueue.B20Validparentheses",
+            "projectName": "CodeAndBTJava_5b7fa85f"
+        },
+        {
+            "type": "java",
+            "name": "Current File",
+            "request": "launch",
+            "mainClass": "${file}"
+        },
+        {
+            "type": "java",
+            "name": "AplusB",
+            "request": "launch",
+            "mainClass": "Array.AplusB",
+            "projectName": "CodeAndBTJava_5b7fa85f"
+        },
+        {
+            "type": "java",
+            "name": "B1768MergeStringsAlternately",
+            "request": "launch",
+            "mainClass": "Array.B1768MergeStringsAlternately",
+            "projectName": "CodeAndBTJava_5b7fa85f"
+        },
+        {
+            "type": "java",
+            "name": "B387FirstUniqueCharacterC2",
+            "request": "launch",
+            "mainClass": "Array.B387FirstUniqueCharacterC2",
+            "projectName": "CodeAndBTJava_5b7fa85f"
+        },
+        {
+            "type": "java",
+            "name": "B414ThirdMaximumNumber",
+            "request": "launch",
+            "mainClass": "Array.B414ThirdMaximumNumber",
+            "projectName": "CodeAndBTJava_5b7fa85f"
+        },
+        {
+            "type": "java",
+            "name": "B88MergeSortedArray",
+            "request": "launch",
+            "mainClass": "Array.B88MergeSortedArray",
+            "projectName": "CodeAndBTJava_5b7fa85f"
+        },
+        {
+            "type": "java",
+            "name": "countDifferentElement",
+            "request": "launch",
+            "mainClass": "Array.countDifferentElement",
+            "projectName": "CodeAndBTJava_5b7fa85f"
+        },
+        {
+            "type": "java",
+            "name": "countDifferentElement2",
+            "request": "launch",
+            "mainClass": "Array.countDifferentElement2",
+            "projectName": "CodeAndBTJava_5b7fa85f"
+        },
+        {
+            "type": "java",
+            "name": "evenPosEven",
+            "request": "launch",
+            "mainClass": "Array.evenPosEven",
+            "projectName": "CodeAndBTJava_5b7fa85f"
+        },
+        {
+            "type": "java",
+            "name": "frequencyDifferentElement",
+            "request": "launch",
+            "mainClass": "Array.frequencyDifferentElement",
+            "projectName": "CodeAndBTJava_5b7fa85f"
+        },
+        {
+            "type": "java",
+            "name": "frequencyDifferentElement2",
+            "request": "launch",
+            "mainClass": "Array.frequencyDifferentElement2",
+            "projectName": "CodeAndBTJava_5b7fa85f"
+        },
+        {
+            "type": "java",
+            "name": "greaterThanXandLessX",
+            "request": "launch",
+            "mainClass": "Array.greaterThanXandLessX",
+            "projectName": "CodeAndBTJava_5b7fa85f"
+        },
+        {
+            "type": "java",
+            "name": "markArr3",
+            "request": "launch",
+            "mainClass": "Array.markArr3",
+            "projectName": "CodeAndBTJava_5b7fa85f"
+        },
+        {
+            "type": "java",
+            "name": "markArr4",
+            "request": "launch",
+            "mainClass": "Array.markArr4",
+            "projectName": "CodeAndBTJava_5b7fa85f"
+        },
+        {
+            "type": "java",
+            "name": "markArr5",
+            "request": "launch",
+            "mainClass": "Array.markArr5",
+            "projectName": "CodeAndBTJava_5b7fa85f"
+        },
+        {
+            "type": "java",
+            "name": "printDifferentElement",
+            "request": "launch",
+            "mainClass": "Array.printDifferentElement",
+            "projectName": "CodeAndBTJava_5b7fa85f"
+        },
+        {
+            "type": "java",
+            "name": "printDifferentElement2",
+            "request": "launch",
+            "mainClass": "Array.printDifferentElement2",
+            "projectName": "CodeAndBTJava_5b7fa85f"
+        },
+        {
+            "type": "java",
+            "name": "B374GuessNumberHigherorLower",
+            "request": "launch",
+            "mainClass": "BinarySearch.B374GuessNumberHigherorLower",
+            "projectName": "CodeAndBTJava_5b7fa85f"
+        },
+        {
+            "type": "java",
+            "name": "Fibo",
+            "request": "launch",
+            "mainClass": "DynamicProgramming.Fibo",
+            "projectName": "CodeAndBTJava_5b7fa85f"
+        },
+        {
+            "type": "java",
+            "name": "CauA2024",
+            "request": "launch",
+            "mainClass": "Hutech.CodeWar.CauA2024",
+            "projectName": "CodeAndBTJava_5b7fa85f"
+        },
+        {
+            "type": "java",
+            "name": "CauD2024",
+            "request": "launch",
+            "mainClass": "Hutech.CodeWar.CauD2024",
+            "projectName": "CodeAndBTJava_5b7fa85f"
+        },
+        {
+            "type": "java",
+            "name": "B203RemoveLinkedListElements",
+            "request": "launch",
+            "mainClass": "LinkedList.B203RemoveLinkedListElements",
+            "projectName": "CodeAndBTJava_5b7fa85f"
+        },
+        {
+            "type": "java",
+            "name": "ArrayQuery",
+            "request": "launch",
+            "mainClass": "Map.ArrayQuery",
+            "projectName": "CodeAndBTJava_5b7fa85f"
+        },
+        {
+            "type": "java",
+            "name": "B12Map",
+            "request": "launch",
+            "mainClass": "Map.B12Map",
+            "projectName": "CodeAndBTJava_5b7fa85f"
+        },
+        {
+            "type": "java",
+            "name": "B217ContainsDuplicate",
+            "request": "launch",
+            "mainClass": "Map.B217ContainsDuplicate",
+            "projectName": "CodeAndBTJava_5b7fa85f"
+        },
+        {
+            "type": "java",
+            "name": "B242ValidAnagram",
+            "request": "launch",
+            "mainClass": "Map.B242ValidAnagram",
+            "projectName": "CodeAndBTJava_5b7fa85f"
+        },
+        {
+            "type": "java",
+            "name": "B387FirstUniqueCharacter",
+            "request": "launch",
+            "mainClass": "Map.B387FirstUniqueCharacter",
+            "projectName": "CodeAndBTJava_5b7fa85f"
+        },
+        {
+            "type": "java",
+            "name": "IntersectionMath",
+            "request": "launch",
+            "mainClass": "Map.IntersectionMath",
+            "projectName": "CodeAndBTJava_5b7fa85f"
+        },
+        {
+            "type": "java",
+            "name": "L5CharacterFrequency",
+            "request": "launch",
+            "mainClass": "Map.L5CharacterFrequency",
+            "projectName": "CodeAndBTJava_5b7fa85f"
+        },
+        {
+            "type": "java",
+            "name": "defferentNumber",
+            "request": "launch",
+            "mainClass": "Map.defferentNumber",
+            "projectName": "CodeAndBTJava_5b7fa85f"
+        },
+        {
+            "type": "java",
+            "name": "elementQuery",
+            "request": "launch",
+            "mainClass": "Map.elementQuery",
+            "projectName": "CodeAndBTJava_5b7fa85f"
+        },
+        {
+            "type": "java",
+            "name": "frequentWithMap",
+            "request": "launch",
+            "mainClass": "Map.frequentWithMap",
+            "projectName": "CodeAndBTJava_5b7fa85f"
+        },
+        {
+            "type": "java",
+            "name": "orderAppearance",
+            "request": "launch",
+            "mainClass": "Map.orderAppearance",
+            "projectName": "CodeAndBTJava_5b7fa85f"
+        },
+        {
+            "type": "java",
+            "name": "B11Set",
+            "request": "launch",
+            "mainClass": "Set.B11Set",
+            "projectName": "CodeAndBTJava_5b7fa85f"
+        },
+        {
+            "type": "java",
+            "name": "B349IntersectionofTwoArrays",
+            "request": "launch",
+            "mainClass": "Set.B349IntersectionofTwoArrays",
+            "projectName": "CodeAndBTJava_5b7fa85f"
+        },
+        {
+            "type": "java",
+            "name": "UnionMath",
+            "request": "launch",
+            "mainClass": "Set.UnionMath",
+            "projectName": "CodeAndBTJava_5b7fa85f"
+        },
+        {
+            "type": "java",
+            "name": "elementQuery(1)",
+            "request": "launch",
+            "mainClass": "Set.elementQuery",
+            "projectName": "CodeAndBTJava_5b7fa85f"
+        },
+        {
+            "type": "java",
+            "name": "orderAppearance(1)",
+            "request": "launch",
+            "mainClass": "Set.orderAppearance",
+            "projectName": "CodeAndBTJava_5b7fa85f"
+        },
+        {
+            "type": "java",
+            "name": "ArrayUnique",
+            "request": "launch",
+            "mainClass": "Sort_Search.ArrayUnique",
+            "projectName": "CodeAndBTJava_5b7fa85f"
+        },
+        {
+            "type": "java",
+            "name": "B10",
+            "request": "launch",
+            "mainClass": "Sort_Search.B10",
+            "projectName": "CodeAndBTJava_5b7fa85f"
+        },
+        {
+            "type": "java",
+            "name": "B11Linear",
+            "request": "launch",
+            "mainClass": "Sort_Search.B11Linear",
+            "projectName": "CodeAndBTJava_5b7fa85f"
+        },
+        {
+            "type": "java",
+            "name": "B215KthLargestElementinanArray",
+            "request": "launch",
+            "mainClass": "Sort_Search.B215KthLargestElementinanArray",
+            "projectName": "CodeAndBTJava_5b7fa85f"
+        },
+        {
+            "type": "java",
+            "name": "B26RemoveDuplicatesfromSortedArray",
+            "request": "launch",
+            "mainClass": "Sort_Search.B26RemoveDuplicatesfromSortedArray",
+            "projectName": "CodeAndBTJava_5b7fa85f"
+        },
+        {
+            "type": "java",
+            "name": "BTdefferentNumber",
+            "request": "launch",
+            "mainClass": "Sort_Search.BTdefferentNumber",
+            "projectName": "CodeAndBTJava_5b7fa85f"
+        },
+        {
+            "type": "java",
+            "name": "BTdefferentNumberWithFrequency",
+            "request": "launch",
+            "mainClass": "Sort_Search.BTdefferentNumberWithFrequency",
+            "projectName": "CodeAndBTJava_5b7fa85f"
+        },
+        {
+            "type": "java",
+            "name": "BTsortOddNumber",
+            "request": "launch",
+            "mainClass": "Sort_Search.BTsortOddNumber",
+            "projectName": "CodeAndBTJava_5b7fa85f"
+        },
+        {
+            "type": "java",
+            "name": "BTsortSumNumber",
+            "request": "launch",
+            "mainClass": "Sort_Search.BTsortSumNumber",
+            "projectName": "CodeAndBTJava_5b7fa85f"
+        },
+        {
+            "type": "java",
+            "name": "BYTE",
+            "request": "launch",
+            "mainClass": "Sort_Search.BYTE",
+            "projectName": "CodeAndBTJava_5b7fa85f"
+        },
+        {
+            "type": "java",
+            "name": "BinarySearchSolution",
+            "request": "launch",
+            "mainClass": "Sort_Search.BinarySearchSolution",
+            "projectName": "CodeAndBTJava_5b7fa85f"
+        },
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "Sort_Search.Main",
+            "projectName": "CodeAndBTJava_5b7fa85f"
+        },
+        {
+            "type": "java",
+            "name": "MinimumDistance",
+            "request": "launch",
+            "mainClass": "Sort_Search.MinimumDistance",
+            "projectName": "CodeAndBTJava_5b7fa85f"
+        },
+        {
+            "type": "java",
+            "name": "B993NumberOfRecentCalls",
+            "request": "launch",
+            "mainClass": "StackAndQueue.B993NumberOfRecentCalls",
+            "projectName": "CodeAndBTJava_5b7fa85f"
+        },
+        {
+            "type": "java",
+            "name": "B1071GreatestCommonDivisorOfStrings",
+            "request": "launch",
+            "mainClass": "String.B1071GreatestCommonDivisorOfStrings",
+            "projectName": "CodeAndBTJava_5b7fa85f"
+        },
+        {
+            "type": "java",
+            "name": "B1446ConsecutiveCharacters",
+            "request": "launch",
+            "mainClass": "String.B1446ConsecutiveCharacters",
+            "projectName": "CodeAndBTJava_5b7fa85f"
+        },
+        {
+            "type": "java",
+            "name": "B1480RunningSum",
+            "request": "launch",
+            "mainClass": "String.B1480RunningSum",
+            "projectName": "CodeAndBTJava_5b7fa85f"
+        },
+        {
+            "type": "java",
+            "name": "B14LongestCommonPrefix",
+            "request": "launch",
+            "mainClass": "String.B14LongestCommonPrefix",
+            "projectName": "CodeAndBTJava_5b7fa85f"
+        },
+        {
+            "type": "java",
+            "name": "B344ReverseString",
+            "request": "launch",
+            "mainClass": "String.B344ReverseString",
+            "projectName": "CodeAndBTJava_5b7fa85f"
+        },
+        {
+            "type": "java",
+            "name": "FrequencyCharacter",
+            "request": "launch",
+            "mainClass": "String.FrequencyCharacter",
+            "projectName": "CodeAndBTJava_5b7fa85f"
+        },
+        {
+            "type": "java",
+            "name": "String26char",
+            "request": "launch",
+            "mainClass": "String.String26char",
+            "projectName": "CodeAndBTJava_5b7fa85f"
+        },
+        {
+            "type": "java",
+            "name": "Tokenizer",
+            "request": "launch",
+            "mainClass": "String.Tokenizer",
+            "projectName": "CodeAndBTJava_5b7fa85f"
+        },
+        {
+            "type": "java",
+            "name": "bigIntegerClass",
+            "request": "launch",
+            "mainClass": "String.bigIntegerClass",
+            "projectName": "CodeAndBTJava_5b7fa85f"
+        },
+        {
+            "type": "java",
+            "name": "birth",
+            "request": "launch",
+            "mainClass": "String.birth",
+            "projectName": "CodeAndBTJava_5b7fa85f"
+        },
+        {
+            "type": "java",
+            "name": "characterFirst",
+            "request": "launch",
+            "mainClass": "String.characterFirst",
+            "projectName": "CodeAndBTJava_5b7fa85f"
+        },
+        {
+            "type": "java",
+            "name": "checkUpperCase",
+            "request": "launch",
+            "mainClass": "String.checkUpperCase",
+            "projectName": "CodeAndBTJava_5b7fa85f"
+        },
+        {
+            "type": "java",
+            "name": "chiXuatHienS1",
+            "request": "launch",
+            "mainClass": "String.chiXuatHienS1",
+            "projectName": "CodeAndBTJava_5b7fa85f"
+        },
+        {
+            "type": "java",
+            "name": "converStringToNumber",
+            "request": "launch",
+            "mainClass": "String.converStringToNumber",
+            "projectName": "CodeAndBTJava_5b7fa85f"
+        },
+        {
+            "type": "java",
+            "name": "convertString",
+            "request": "launch",
+            "mainClass": "String.convertString",
+            "projectName": "CodeAndBTJava_5b7fa85f"
+        },
+        {
+            "type": "java",
+            "name": "countChar",
+            "request": "launch",
+            "mainClass": "String.countChar",
+            "projectName": "CodeAndBTJava_5b7fa85f"
+        },
+        {
+            "type": "java",
+            "name": "countCharWSet",
+            "request": "launch",
+            "mainClass": "String.countCharWSet",
+            "projectName": "CodeAndBTJava_5b7fa85f"
+        },
+        {
+            "type": "java",
+            "name": "countString",
+            "request": "launch",
+            "mainClass": "String.countString",
+            "projectName": "CodeAndBTJava_5b7fa85f"
+        },
+        {
+            "type": "java",
+            "name": "deleteSBuilder",
+            "request": "launch",
+            "mainClass": "String.deleteSBuilder",
+            "projectName": "CodeAndBTJava_5b7fa85f"
+        },
+        {
+            "type": "java",
+            "name": "frequencyString",
+            "request": "launch",
+            "mainClass": "String.frequencyString",
+            "projectName": "CodeAndBTJava_5b7fa85f"
+        },
+        {
+            "type": "java",
+            "name": "giaoAndhop",
+            "request": "launch",
+            "mainClass": "String.giaoAndhop",
+            "projectName": "CodeAndBTJava_5b7fa85f"
+        },
+        {
+            "type": "java",
+            "name": "insertComma",
+            "request": "launch",
+            "mainClass": "String.insertComma",
+            "projectName": "CodeAndBTJava_5b7fa85f"
+        },
+        {
+            "type": "java",
+            "name": "listdifferent",
+            "request": "launch",
+            "mainClass": "String.listdifferent",
+            "projectName": "CodeAndBTJava_5b7fa85f"
+        },
+        {
+            "type": "java",
+            "name": "lowerCase",
+            "request": "launch",
+            "mainClass": "String.lowerCase",
+            "projectName": "CodeAndBTJava_5b7fa85f"
+        },
+        {
+            "type": "java",
+            "name": "markerArrayWMap",
+            "request": "launch",
+            "mainClass": "String.markerArrayWMap",
+            "projectName": "CodeAndBTJava_5b7fa85f"
+        },
+        {
+            "type": "java",
+            "name": "maxAndMinFre",
+            "request": "launch",
+            "mainClass": "String.maxAndMinFre",
+            "projectName": "CodeAndBTJava_5b7fa85f"
+        },
+        {
+            "type": "java",
+            "name": "niceNumber12345",
+            "request": "launch",
+            "mainClass": "String.niceNumber12345",
+            "projectName": "CodeAndBTJava_5b7fa85f"
+        },
+        {
+            "type": "java",
+            "name": "reverseString",
+            "request": "launch",
+            "mainClass": "String.reverseString",
+            "projectName": "CodeAndBTJava_5b7fa85f"
+        },
+        {
+            "type": "java",
+            "name": "sort1",
+            "request": "launch",
+            "mainClass": "String.sort1",
+            "projectName": "CodeAndBTJava_5b7fa85f"
+        },
+        {
+            "type": "java",
+            "name": "sortDigitRemove0",
+            "request": "launch",
+            "mainClass": "String.sortDigitRemove0",
+            "projectName": "CodeAndBTJava_5b7fa85f"
+        },
+        {
+            "type": "java",
+            "name": "splitString",
+            "request": "launch",
+            "mainClass": "String.splitString",
+            "projectName": "CodeAndBTJava_5b7fa85f"
+        },
+        {
+            "type": "java",
+            "name": "sumLargaNumber",
+            "request": "launch",
+            "mainClass": "String.sumLargaNumber",
+            "projectName": "CodeAndBTJava_5b7fa85f"
+        },
+        {
+            "type": "java",
+            "name": "sumisDigit",
+            "request": "launch",
+            "mainClass": "String.sumisDigit",
+            "projectName": "CodeAndBTJava_5b7fa85f"
+        },
+        {
+            "type": "java",
+            "name": "test",
+            "request": "launch",
+            "mainClass": "String.test",
+            "projectName": "CodeAndBTJava_5b7fa85f"
+        },
+        {
+            "type": "java",
+            "name": "test(1)",
+            "request": "launch",
+            "mainClass": "test",
+            "projectName": "CodeAndBTJava_5b7fa85f"
+        }
+    ]
+}
